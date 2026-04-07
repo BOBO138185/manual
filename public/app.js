@@ -57,7 +57,7 @@ function renderPresetButtons() {
     btn.textContent = label;
     btn.title = file;
     btn.addEventListener("click", () => {
-      const src = `../mp4/${encodeURIComponent(file)}`;
+      const src = `./mp4/${encodeURIComponent(file)}`;
       playSrc(file, src);
       syncActive(file);
     });
