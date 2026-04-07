@@ -1,0 +1,14 @@
+{
+  "name": "manual-video-browser",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Browse and play local mp4 files from ./mp4 in the browser (no DB).",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
+
